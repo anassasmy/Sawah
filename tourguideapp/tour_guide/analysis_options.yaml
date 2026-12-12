@@ -1,0 +1,16 @@
+# Turned on so the lints in pubspec.yaml (flutter_lints) actually run.
+# Run: flutter analyze
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Keep these as warnings while the app is being finished, not build failures.
+    unused_import: warning
+    unused_local_variable: warning
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_final_locals: true
+    avoid_print: true
+    use_build_context_synchronously: true

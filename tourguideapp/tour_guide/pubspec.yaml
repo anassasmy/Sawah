@@ -1,0 +1,53 @@
+name: tour_guide
+description: Tour Guide App - plan trips in Egypt, Turkey, France and Saudi Arabia.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Flutter 3.50 moved Material and Cupertino out of the SDK: these packages carry
+  # the widgets and the Material Icons font (without them icons show as boxes).
+  material_ui: ^1.13.0
+  cupertino_ui: ^1.1.8
+  # State management (Flutter Advanced - Session 3: Bloc / Cubit)
+  flutter_bloc: ^8.1.6
+
+  # Backend (Firebase): login, database, notifications.
+  # Pinned on purpose: without a version, a fresh `flutter pub get` picks
+  # whatever is newest that day, which is not what the app was built against.
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  cloud_firestore: ^7.2.0
+  firebase_messaging: ^17.1.0
+
+  # Extra place information from the Wikipedia API (Flutter Advanced - Session 4: Dio)
+  dio: ^5.11.1
+
+  # Map inside the app: OpenStreetMap (free, no key). Google Maps app opens by link.
+  flutter_map: ^8.0.0
+  latlong2: ^0.9.1
+  url_launcher: ^6.3.3
+
+  # "You're near a place" alerts: location + phone notifications
+  geolocator: ^14.0.0
+  flutter_local_notifications: ^19.0.0
+
+  # Saving on the phone
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
